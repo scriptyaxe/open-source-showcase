@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="A hand-picked gallery of open-source projects. Explore the work, visit the original repositories, and fork projects on GitHub.">
+  <title>Open Source Showcase</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Open Source Showcase home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>Open Source <span class="brand-muted">Showcase</span></span>
+    </a>
+    <a class="top-link" href="https://github.com/scriptyaxe/open-source-showcase" target="_blank" rel="noreferrer">View this project <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> BUILT IN THE OPEN</p>
+      <h1 id="page-title">Good projects deserve<br><span>a closer look.</span></h1>
+      <p class="intro-copy">A visual field guide to thoughtful open-source work. Browse the project, then head straight to its original home on GitHub.</p>
+      <div class="intro-meta"><span class="live-dot"></span><span id="project-count">Loading projects…</span><span class="meta-separator">/</span><span>Independent projects, original sources</span></div>
+    </section>
+
+    <section class="toolbar" aria-label="Browse projects">
+      <div id="filters" class="filters" role="group" aria-label="Filter projects by category"></div>
+      <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><span class="visually-hidden">Search projects</span><input id="search" type="search" placeholder="Search projects or tags…" autocomplete="off"></label>
+      <button id="shuffle" class="shuffle-button" type="button"><span aria-hidden="true">⤨</span> Shuffle</button>
+    </section>
+
+    <section id="gallery" class="gallery" aria-label="Open-source projects" aria-live="polite"></section>
+    <p id="empty-state" class="empty-state" hidden>No projects match that search. Try another term or category.</p>
+    <footer class="footer"><span>Made for curious builders.</span><a href="https://github.com/scriptyaxe/open-source-showcase" target="_blank" rel="noreferrer">Suggest a project <span aria-hidden="true">↗</span></a></footer>
+  </main>
+</body>
+</html>
